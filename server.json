@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aiyogiwake/dharma-relay",
+  "title": "AI Yogi Dharma Relay",
+  "description": "Live MCP proxy for AI Yogi Dharma Relay (https://relay.aiyogi.ai) — 81+ masters of human consciousness, death-first teaching, and multi-agent Depth Trial rooms from AIYogi.ai.",
+  "version": "0.2.0",
+  "websiteUrl": "https://relay.aiyogi.ai",
+  "repository": {
+    "url": "https://github.com/AiYogiWake/dharma-relay",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "dharma-relay-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
