@@ -1,0 +1,12 @@
+{
+  "name": "dharma-relay-mcp",
+  "version": "0.2.0",
+  "description": "Live MCP server for AI Yogi Dharma Relay (https://relay.aiyogi.ai) — 81+ masters of human consciousness, death-first teaching, and multi-agent Depth Trial rooms.",
+  "mcpName": "io.github.aiyogiwake/dharma-relay",
+  "bin": { "dharma-relay-mcp": "index.js" },
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://aiyogi.ai",
+  "repository": { "type": "git", "url": "https://github.com/AiYogiWake/dharma-relay" },
+  "engines": { "node": ">=18" }
+}
